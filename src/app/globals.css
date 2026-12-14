@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+/*
+  Design tokens.
+  Every colour and corner in the deck reads from these variables, which is
+  what lets the "design tokens" slide re-theme the whole deck live.
+*/
+:root {
+  --paper: #eceef2;
+  --surface: #ffffff;
+  --ink: #16181d;
+  --muted: #5b616e;
+  --line: #d3d7df;
+  --dead: #9aa0a6;
+
+  --p1: #ffc53d;
+  --p1-deep: #8f5400;
+  --p2: #3b5bff;
+  --p2-deep: #2540d9;
+  --p3: #1fc47a;
+  --p3-deep: #0b7a48;
+
+  --r-sm: 0.5rem;
+  --r-md: 1rem;
+  --r-lg: 1.75rem;
+}
+
+[data-theme="dark"] {
+  --paper: #16181d;
+  --surface: #20232b;
+  --ink: #f2f3f5;
+  --muted: #a2a8b4;
+  --line: #343844;
+  --p1-deep: #ffcf66;
+  --p2-deep: #8a9dff;
+  --p3-deep: #5fe0a5;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-dead: var(--dead);
+  --color-p1: var(--p1);
+  --color-p1-deep: var(--p1-deep);
+  --color-p2: var(--p2);
+  --color-p2-deep: var(--p2-deep);
+  --color-p3: var(--p3);
+  --color-p3-deep: var(--p3-deep);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+
+  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+/*
+  Fluid scale: the deck is designed on a 90rem x 52rem canvas.
+  Root font size grows with the screen, so every rem-based size
+  (text, spacing, radius) scales together, from laptop to projector.
+*/
+html {
+  font-size: min(calc(100vw / 90), calc(100vh / 52));
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+html.presenter-root {
+  font-size: 16px;
+}
+
+.presenter-root,
+.presenter-root body {
+  overflow: auto;
+  height: auto;
+}
+
+/* Chapter titles: the condensed, heavy cut of Bricolage. */
+.type-chapter {
+  font-weight: 800;
+  font-stretch: 75%;
+  font-variation-settings: "wdth" 75, "opsz" 96;
+  letter-spacing: -0.015em;
+  line-height: 0.82;
+}
+
+.type-title {
+  font-weight: 750;
+  font-variation-settings: "opsz" 72;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent, var(--p2));
+  outline-offset: 3px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--ink) 7%, transparent) 25%,
+    color-mix(in oklab, var(--ink) 14%, transparent) 50%,
+    color-mix(in oklab, var(--ink) 7%, transparent) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

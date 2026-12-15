@@ -16,7 +16,7 @@ import {
   ImageDown,
   Ruler,
 } from "lucide-react";
-import { GOAL, PAYING_SUBSCRIBERS, SIGNUPS } from "@/deck/config";
+import { GOAL, PAYING_SUBSCRIBERS, PLAN_PRICE, SIGNUPS } from "@/deck/config";
 import { Panel, Points, Segmented, SlideFrame } from "@/components/kit";
 import { Pipeline } from "@/components/motion";
 import { Chapter, NextUp, Recap } from "./shared";
@@ -418,7 +418,7 @@ export function Results() {
             <span className="text-[1.8rem] font-bold">Our goal</span>
             <span className="rounded-full bg-white/15 px-3.5 py-1 text-[1rem] font-bold">by {GOAL.by}</span>
           </div>
-          <div className="mt-6 flex flex-col gap-7">
+          <div className="mt-4 flex flex-col gap-4">
             {bars.map((b, i) => (
               <div key={b.label}>
                 <div className="flex items-baseline justify-between">
@@ -438,14 +438,27 @@ export function Results() {
               </div>
             ))}
           </div>
-          <div className="mt-7 text-[1rem] font-semibold opacity-60">How</div>
-          <ul className="mt-2 space-y-2 text-[1.2rem] leading-snug">
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.6 }}
+            className="mt-5 flex items-baseline justify-between gap-4 rounded-md bg-white/8 px-5 py-2.5"
+          >
+            <span className="text-[1.15rem] opacity-80">
+              If we hit it: {GOAL.paying} sellers × ₹{PLAN_PRICE}
+            </span>
+            <span className="text-[2rem] font-extrabold tabular-nums whitespace-nowrap">
+              ₹{(GOAL.paying * PLAN_PRICE).toLocaleString("en-IN")}
+              <span className="text-[1.15rem] font-semibold opacity-70"> a month</span>
+            </span>
+          </motion.div>
+          <ul className="mt-4 space-y-1 text-[1.15rem] leading-snug">
             <li>Free samples made from each seller's own product</li>
             <li>Partners who already have sellers watching them</li>
             <li>The agent's daily follow-ups, every morning at 10</li>
           </ul>
-          <p className="mt-auto text-[1.35rem] leading-snug font-bold text-accent">
-            Building is the easy part now. Selling is the real work. Start practising it.
+          <p className="mt-auto pt-4 text-[1.3rem] leading-snug font-bold text-accent">
+            Building is the easy part now. Selling is the real work. Check on us on {GOAL.by}.
           </p>
         </div>
       </div>

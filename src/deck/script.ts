@@ -282,14 +282,16 @@ export const SCRIPT: Record<string, SlideScript> = {
     do: "Switch to 'Plan B: partners' and drag the slider to 10, then 30.",
   },
   results: {
-    minutes: 1.25,
+    minutes: 1.5,
     say: [
       "So. Two weeks in. Here's the honest number. (pause) Zero paying customers. Yet.",
       "Payments work. We tested them with our own money. Four sellers have signed up so far. But nobody from outside has paid us yet. We could have put a nicer number on this slide. We didn't want to.",
       "Because this is the real lesson of the whole talk. Building is the easy part now. Two days, with agents. Selling is the real work.",
       "So here's our goal, out loud, and you can hold us to it: twenty paying sellers by the thirty-first of December. With free samples made from their own products, partners who already have an audience, and the agent following up every morning.",
+      "(point at the money line) Twenty sellers at four hundred and ninety-nine rupees a month. That's nine thousand, nine hundred and eighty rupees, every month, from something we built in two days.",
+      "So check on us on the thirty-first of December. We'll post the real number, whatever it is.",
     ],
-    remember: "Zero, yet. Goal: twenty paying sellers by 31 December.",
+    remember: "Zero, yet. Goal: twenty paying sellers by 31 December. That's ₹9,980 a month.",
     do: "Let the bars fill to where we really are. Say the goal slowly.",
   },
 

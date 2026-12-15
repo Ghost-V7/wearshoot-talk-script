@@ -17,6 +17,9 @@ export const SIGNUPS = 4;
 // The goal on slide 25. It is shown as a goal, never as a result.
 export const GOAL = { paying: 20, signups: 20, by: "31 December" };
 
+// The monthly plan price in rupees. Slide 25 shows what the goal would earn each month.
+export const PLAN_PRICE = 499;
+
 export type PartId = 0 | 1 | 2 | 3;
 
 export const PARTS: Record<PartId, { name: string; long: string; speaker: string; color: string; deep: string }> = {
@@ -27,4 +30,4 @@ export const PARTS: Record<PartId, { name: string; long: string; speaker: string
 };
 
 // Target speaking time for each part, in minutes (used by the presenter timer).
-export const PART_TARGET_MIN: Record<PartId, number> = { 0: 4, 1: 8.25, 2: 8.5, 3: 9.25 };
+export const PART_TARGET_MIN: Record<PartId, number> = { 0: 4, 1: 8.25, 2: 8.5, 3: 9.5 };

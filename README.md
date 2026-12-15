@@ -9,9 +9,9 @@ The point for the class: AI agents write the code now, but you still have to kno
 | Part | Slides | Speaker | What it covers |
 |---|---|---|---|
 | Opening | 1–2 | All three | The product and the one-week timeline |
-| 1. Research | 3–10 | Speaker 1 | The problem (drag the photo), competitors, who owns the market, the gap, what people search, go or no-go, picking the name and domain |
-| 2. Build | 11–17 | Speaker 2 | The stack, our workbench of tools, the two days of commits on Bitbucket, a tour of the real site, payments and security, testing and debugging with agents |
-| 3. Launch | 18–25 | Speaker 3 | One-command deploy, the launch-ready checklist, free tools for Google, marketing made with code, the AI marketing agent, launch week honestly and plan B (partners), results |
+| 1. Research | 3–10 | Vivan | The problem (drag the photo), competitors, who owns the market, the gap, what people search, go or no-go, picking the name and domain |
+| 2. Build | 11–17 | Vikam | The stack, our workbench of tools, the two days of commits on Bitbucket, a tour of the real site, payments and security, testing and debugging with agents |
+| 3. Launch | 18–25 | Rahul | One-command deploy, the launch-ready checklist, free tools for Google, marketing made with code, the AI marketing agent, launch week honestly and plan B (partners), results |
 | Finale | 26–27 | All three | The 18-step path on one page, questions with a QR code to wearshoot.com |
 
 ## Run it
@@ -28,7 +28,7 @@ Open http://localhost:3000.
 
 All in `src/deck/config.ts`:
 
-- `SPEAKERS`: your three names.
+- `SPEAKERS`: our three names (Vivan, Vikam, Rahul).
 - `PAYING_SUBSCRIBERS` and `SIGNUPS`: the real numbers on the day, from /admin. Count only people from outside, not your own test payments. They show on slide 25.
 - `GOAL`: the target on slide 25 (8 paying customers and 20 sign-ups by 31 December). It is shown as a goal, never as a result.
 

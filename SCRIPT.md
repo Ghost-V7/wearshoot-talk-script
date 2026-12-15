@@ -1,29 +1,37 @@
 # WearShoot talk: the team script
 
-About 30 minutes, 27 slides, three speakers. It's our story, so don't read it out: read your part out loud three times, then tell it your own way.
+About 30 minutes, 27 slides: Vivan, Vikam and Rahul. It's our story, so don't read it out: read your part out loud three times, then tell it your own way.
 
 ## Files
 
 - **[WearShoot-Talk-Script.pdf](WearShoot-Talk-Script.pdf)**: the script with a picture of every slide. Best on a phone.
-- **[WearShoot-Talk-Practice.pptx](WearShoot-Talk-Practice.pptx)**: all 27 slides with the script in the speaker notes. Practise in presenter view. (Click the file, then the download button.)
+- **[WearShoot-Talk-Practice.pptx](WearShoot-Talk-Practice.pptx)**: all 27 slides with the script in the speaker notes. Practise in presenter view. (Open the file, then press the download button.)
 - **[WearShoot-Talk-Script.docx](WearShoot-Talk-Script.docx)**: the same script in Word, to edit or print.
 
 ## Who says what
 
 | Part | Speaker | Slides | Time |
 |---|---|---|---|
-| Opening | Speaker 1, Speaker 2 | 1 to 2 | about 2¼ min |
-| Research | Speaker 1 | 3 to 10 | about 8¼ min |
-| Build | Speaker 2 | 11 to 17 | about 8½ min |
-| Launch | Speaker 3 | 18 to 25 | about 9¼ min |
-| Finale | Speaker 1, Speaker 3 | 26 to 27 | about 1¾ min |
+| Opening | Vivan (cover), Vikam (slide 2) | 1 to 2 | about 2¼ min |
+| Research | Vivan | 3 to 10 | about 8¼ min |
+| Build | Vikam | 11 to 17 | about 8½ min |
+| Launch | Rahul | 18 to 25 | about 9¼ min |
+| Finale | Vivan (path), Rahul (questions) | 26 to 27 | about 1¾ min |
 
 **How to use it:** each slide has one **If you blank** line: if you lose your place, say it and carry on. **Your own moment** asks for one true line from you. (Brackets) are actions: pause, click, drag.
+
+## The hand-offs
+
+- Slide 2, Vikam: "...One of us takes each part. Vivan, start us off."
+- Slide 10, Vivan: "Now Vikam will show you how we built it."
+- Slide 17, Vikam: "And telling the world is Rahul's part."
+- Slide 25 to 26: Rahul finishes the goal, then nods to Vivan for the one-page path.
+- Slide 27: Rahul closes. All three stand together for questions.
 
 ## The script
 
 ### 1. Idea to paying customers
-*Speaker 1, about 1 min*
+*Vivan, about 1 min*
 
 > **If you blank:** A photo on a bed becomes a model photo. Two weeks ago this didn't exist.
 
@@ -38,7 +46,7 @@ We're not here to show off. We did every step ourselves, with AI agents, and we 
 **Click:** Let it cycle through two products before you start talking.
 
 ### 2. Two weeks ago an idea, today live
-*Speaker 2, about 1¼ min*
+*Vikam, about 1¼ min*
 
 > **If you blank:** Sunday evening, first code. Monday night, live. Building was easy, selling is hard.
 
@@ -48,17 +56,17 @@ Sunday the 29th of November, ten to six in the evening: the first line of code. 
 
 But we'll be honest with you from the start. Building it was the easy part. Getting people to pay is the hard part, and we're still in the middle of it. We'll show you that too.
 
-We split the talk in three: research, build, launch. One of us takes each part. Speaker 1, start us off.
+We split the talk in three: research, build, launch. One of us takes each part. Vivan, start us off.
 
 ### 3. Part 1: Research
-*Speaker 1, about ¼ min*
+*Vivan, about ¼ min*
 
 > **If you blank:** Will people pay? Can we reach them?
 
 Part one: research. Everything we did before writing a single line of code. Really just two questions: will people pay for this, and can we reach them?
 
 ### 4. The problem (drag the photo)
-*Speaker 1, about 1¼ min*
+*Vivan, about 1¼ min*
 
 > **If you blank:** A real pain, every week, with every new product.
 
@@ -75,7 +83,7 @@ So that was the first thing we looked for: a pain that comes back every single w
 **Click:** Drag the line slowly left and right. Then click another product on the right.
 
 ### 5. Find the competitors
-*Speaker 1, about 1¼ min*
+*Vivan, about 1¼ min*
 
 > **If you blank:** Competitors are proof that people pay.
 
@@ -92,7 +100,7 @@ So what does that tell you? People are already paying for this. Competitors aren
 **Click:** Click Drapify, SareeViz, then Ayna.
 
 ### 6. Does one company own the market?
-*Speaker 1, about ¾ min*
+*Vivan, about ¾ min*
 
 > **If you blank:** Nobody has won small sellers yet.
 
@@ -105,7 +113,7 @@ Ayna owns the big brands. But small Indian sellers, the ones with a phone and a 
 **Click:** Click 'Place WearShoot'.
 
 ### 7. Find the gap
-*Speaker 1, about 1 min*
+*Vivan, about 1 min*
 
 > **If you blank:** Their weak spot becomes our feature.
 
@@ -118,7 +126,7 @@ Every answer here came straight from the gaps in that teardown. Their weak spot 
 **Click:** Click 'Show our answer' and let the cards flip.
 
 ### 8. What people search (keywords, trends)
-*Speaker 1, about 1½ min*
+*Vivan, about 1½ min*
 
 > **If you blank:** The big searches are taken. Find the growing, quiet ones.
 
@@ -135,7 +143,7 @@ Quick honesty note: the numbers on this slide are examples, to show the method. 
 **Click:** Click 'ai photoshoot', then 'Find the sweet spot'. Let the trend line draw.
 
 ### 9. Go or no-go
-*Speaker 1, about ¾ min*
+*Vivan, about ¾ min*
 
 > **If you blank:** Five yeses, go. Remember the last question.
 
@@ -148,7 +156,7 @@ And remember that last question. It comes back later.
 **Click:** Tick all five fast, then pause on the stamp.
 
 ### 10. Name it, grab the domain
-*Speaker 1, about 1½ min*
+*Vivan, about 1½ min*
 
 > **If you blank:** Bought at 5:42, coding at 5:50.
 
@@ -164,21 +172,21 @@ We bought it at 5:42 on Sunday evening. The first line of code was at 5:50. Eigh
 
 That's the point of part one. One evening of research and one good chat, and you're further ahead than a month of just thinking about it. These tools are free, on the phone in your pocket.
 
-Now Speaker 2 will show you how we built it.
+Now Vikam will show you how we built it.
 
 **Your own moment:** In one honest line, say what it felt like when WearShoot showed 'free'.
 
 **Click:** It plays by itself. Press Replay if you talked over it.
 
 ### 11. Part 2: Build
-*Speaker 2, about ¼ min*
+*Vikam, about ¼ min*
 
 > **If you blank:** The agent writes. We check.
 
 Thanks. Part two: build. We turned the research into a plan, picked our tools, and let the agent write the code. Our job changed. We became the ones who check.
 
 ### 12. Choose the stack
-*Speaker 2, about 1 min*
+*Vikam, about 1 min*
 
 > **If you blank:** Boring, popular tools. The agent knows them best.
 
@@ -191,7 +199,7 @@ You don't need to remember the names. Remember the rule: boring and popular.
 **Click:** Click three or four layers, not all of them.
 
 ### 13. Our workbench (the tools)
-*Speaker 2, about 1½ min*
+*Vikam, about 1½ min*
 
 > **If you blank:** No magic app. A workbench, one job per tool.
 
@@ -208,7 +216,7 @@ And what did we do? We read it. We tested it. That's the job now.
 **Click:** Let the editor play, then point at the tools list from top to bottom.
 
 ### 14. Two days on Bitbucket
-*Speaker 2, about 1¼ min*
+*Vikam, about 1¼ min*
 
 > **If you blank:** The agent typed. We chose the order and checked every step.
 
@@ -223,7 +231,7 @@ Now, the agent typed the code. But it didn't decide the order. It didn't decide 
 **Your own moment:** One real moment from that Sunday night: what broke, what you ate, when you slept. One line is enough.
 
 ### 15. What two days built (live site)
-*Speaker 2, about 1½ min*
+*Vikam, about 1½ min*
 
 > **If you blank:** Phone first, because sellers live on their phones.
 
@@ -236,7 +244,7 @@ So what did two days build? This is the real site. You can try it before you sig
 **Click:** Let the laptop view scroll, switch to Phone, then Live site and click around for a few seconds. Live needs Wi-Fi.
 
 ### 16. Payments and security
-*Speaker 2, about 1½ min*
+*Vikam, about 1½ min*
 
 > **If you blank:** The browser can lie. Only trust the server.
 
@@ -249,7 +257,7 @@ One rule here you should never forget: the browser can lie. Anyone can change wh
 **Click:** Let Payments play, then switch to Security and click three risks.
 
 ### 17. Test and debug with agents
-*Speaker 2, about 1½ min*
+*Vikam, about 1½ min*
 
 > **If you blank:** Test, fix, deploy, test again. Then tell the world.
 
@@ -263,19 +271,19 @@ So that goes back to Claude Code, which fixes it. We deploy. The agent tests aga
 
 That's the loop. Test, fix, deploy, test again, until everything passes. Only then do you tell the world.
 
-And telling the world is Speaker 3's part.
+And telling the world is Rahul's part.
 
 **Click:** It runs by itself. Pause on the red bug, then on the loop.
 
 ### 18. Part 3: Launch
-*Speaker 3, about ¼ min*
+*Rahul, about ¼ min*
 
 > **If you blank:** Built is not launched.
 
 Thanks. Part three: launch. And here's something we learned the hard way: built is not launched. It has to be live, people have to find it, and someone has to sell it.
 
 ### 19. One-command deploy
-*Speaker 3, about ¾ min*
+*Rahul, about ¾ min*
 
 > **If you blank:** One command. If it's risky, it stops.
 
@@ -284,7 +292,7 @@ Putting it live is one command, and the agent wrote that too.
 We push the code. The server pulls it, builds it, backs up the database, updates it, and restarts. And if a change could lose data, it stops, and the old site just keeps running. So a mistake never takes the site down.
 
 ### 20. Launch-ready checklist
-*Speaker 3, about 1¼ min*
+*Rahul, about 1¼ min*
 
 > **If you blank:** Twelve boring checks, and we still missed one.
 
@@ -299,7 +307,7 @@ So even with a checklist, you'll miss something. That's normal. Just keep checki
 **Click:** Let it tick through, pause on the red card, then click 'Fix it'.
 
 ### 21. Free tools for Google (live)
-*Speaker 3, about 1¼ min*
+*Rahul, about 1¼ min*
 
 > **If you blank:** Free tools bring free Google visitors.
 
@@ -312,7 +320,7 @@ This one is live. Watch. (change the price) A seller uses it for a real problem,
 **Click:** Click 'Use it live' on the calculator and change the selling price. Live needs Wi-Fi.
 
 ### 22. Marketing made with code
-*Speaker 3, about 1 min*
+*Rahul, about 1 min*
 
 > **If you blank:** Videos made with code. Change one line, they all update.
 
@@ -325,7 +333,7 @@ And then we tried something new. We handed all of it to an AI agent.
 **Click:** Click one post to enlarge it, click again to close.
 
 ### 23. An AI agent ran our marketing
-*Speaker 3, about 1¾ min*
+*Rahul, about 1¾ min*
 
 > **If you blank:** One goal, find sellers. Every morning at ten.
 
@@ -344,11 +352,11 @@ Now it runs every morning at ten on its own. It reads replies, answers them, sen
 **Click:** Let it cycle twice, then click YouTube and Gmail.
 
 ### 24. Launch week, honestly (plan B)
-*Speaker 3, about 1¾ min*
+*Rahul, about 1¾ min*
 
 > **If you blank:** The offer wasn't the problem. Reach was. So borrow an audience.
 
-Now let's be honest. Remember the last question on Speaker 1's checklist? Can we reach sellers cheaply? We said yes. That's where we were wrong.
+Now let's be honest. Remember the last question on Vivan's checklist? Can we reach sellers cheaply? We said yes. That's where we were wrong.
 
 Building took two days. Getting heard is the hard part. Twenty DMs: one yes. Thirty-seven emails: replies take days. And a brand-new account with thirty followers reaches almost nobody.
 
@@ -361,7 +369,7 @@ And the agent built this page, the links and the tracking in one evening.
 **Click:** Switch to 'Plan B: partners' and drag the slider to 10, then 30.
 
 ### 25. Two weeks in: honest numbers and the goal
-*Speaker 3, about 1¼ min*
+*Rahul, about 1¼ min*
 
 > **If you blank:** Zero, yet. Goal: eight paying, twenty sign-ups by 31 December.
 
@@ -376,7 +384,7 @@ So here's our goal, out loud, and you can hold us to it: eight paying sellers an
 **Click:** Let the bars fill to where we really are. Say the goal slowly.
 
 ### 26. The whole path
-*Speaker 1, about ¾ min*
+*Vivan, about ¾ min*
 
 > **If you blank:** Eighteen steps on one page. Take a photo.
 
@@ -387,7 +395,7 @@ It's the exact checklist we'll use for our next product. Use it for yours.
 **Click:** Give people five seconds to take a photo.
 
 ### 27. Questions
-*Speaker 3, about 1 min*
+*Rahul, about 1 min*
 
 > **If you blank:** Building is automated. Knowing what to build and selling it is on us.
 
@@ -413,3 +421,29 @@ Thank you. Questions?
 - Don't read the slide. Tell them what isn't on it.
 - Say the honest parts plainly. That's where people lean in.
 - If a demo breaks: "that's live software for you", and carry on.
+
+## Questions they might ask
+
+**Did the AI write all the code?**  
+Almost all the typing, yes. We decided what to build and in what order, read what it wrote, and tested every step. When something was wrong, like the cache bug, we caught it and sent it back.
+
+**Do I need to know coding to do this?**  
+It helps to read code, but you learn much faster this way. Start with something small, and ask the agent to explain every change it makes.
+
+**How much did it cost?**  
+Give your real numbers: the domain, the server, the Claude plan. Don't guess.
+
+**Why zero paying customers?**  
+Reach, not the product. A new account with 30 followers reaches almost nobody. That's why we're doing free samples and partners who already have an audience. Ask us again on 31 December.
+
+**How does the image part work?**  
+We built our own image API. That part we keep private, but the website, payments and marketing are all on the slides.
+
+**Isn't it risky letting an agent post and email for you?**  
+That's why it has rules: no WhatsApp, no LinkedIn, personal messages only, no mass mailing. It stopped on Telegram and Reddit by itself. And we read its log every day.
+
+**What would you do differently?**  
+Plan the selling before the building. Find the audience first, then build. Building was two days. Reach is the slow part.
+
+**How should I start?**  
+Slide 26. Pick a problem you see every week, spend one evening on research with Claude, then build the smallest version in a weekend.

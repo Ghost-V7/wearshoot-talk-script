@@ -15,7 +15,7 @@ About 30 minutes, 27 slides: Vivan, Vikam and Rahul. It's our story, so don't re
 | Opening | Vivan (cover), Vikam (slide 2) | 1 to 2 | about 2¼ min |
 | Research | Vivan | 3 to 10 | about 8¼ min |
 | Build | Vikam | 11 to 17 | about 8½ min |
-| Launch | Rahul | 18 to 25 | about 9¼ min |
+| Launch | Rahul | 18 to 25 | about 9½ min |
 | Finale | Vivan (path), Rahul (questions) | 26 to 27 | about 1¾ min |
 
 **How to use it:** each slide has one **If you blank** line: if you lose your place, say it and carry on. **Your own moment** asks for one true line from you. (Brackets) are actions: pause, click, drag.
@@ -369,9 +369,9 @@ And the agent built this page, the links and the tracking in one evening.
 **Click:** Switch to 'Plan B: partners' and drag the slider to 10, then 30.
 
 ### 25. Two weeks in: honest numbers and the goal
-*Rahul, about 1¼ min*
+*Rahul, about 1½ min*
 
-> **If you blank:** Zero, yet. Goal: twenty paying sellers by 31 December.
+> **If you blank:** Zero, yet. Goal: twenty paying sellers by 31 December. That's ₹9,980 a month.
 
 So. Two weeks in. Here's the honest number. (pause) Zero paying customers. Yet.
 
@@ -380,6 +380,10 @@ Payments work. We tested them with our own money. Four sellers have signed up so
 Because this is the real lesson of the whole talk. Building is the easy part now. Two days, with agents. Selling is the real work.
 
 So here's our goal, out loud, and you can hold us to it: twenty paying sellers by the thirty-first of December. With free samples made from their own products, partners who already have an audience, and the agent following up every morning.
+
+(point at the money line) Twenty sellers at four hundred and ninety-nine rupees a month. That's nine thousand, nine hundred and eighty rupees, every month, from something we built in two days.
+
+So check on us on the thirty-first of December. We'll post the real number, whatever it is.
 
 **Click:** Let the bars fill to where we really are. Say the goal slowly.
 

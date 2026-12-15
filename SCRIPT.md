@@ -375,7 +375,7 @@ And the agent built this page, the links and the tracking in one evening.
 
 So. Two weeks in. Here's the honest number. (pause) Zero paying customers. Yet.
 
-Payments work. We tested them with our own money. But nobody from outside has paid us yet. We could have put a nicer number on this slide. We didn't want to.
+Payments work. We tested them with our own money. Four sellers have signed up so far. But nobody from outside has paid us yet. We could have put a nicer number on this slide. We didn't want to.
 
 Because this is the real lesson of the whole talk. Building is the easy part now. Two days, with agents. Selling is the real work.
 

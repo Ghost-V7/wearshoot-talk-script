@@ -1,8 +1,8 @@
 // ✏️  Put your real names here. They appear on the cover, chapter slides and the presenter view.
 export const SPEAKERS = {
-  1: "Speaker 1",
-  2: "Speaker 2",
-  3: "Speaker 3",
+  1: "Vivan",
+  2: "Vikam",
+  3: "Rahul",
 } as const;
 
 // The live site. The last slide turns it into a QR code.

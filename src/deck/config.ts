@@ -10,9 +10,9 @@ export const LIVE_SITE_URL = "https://wearshoot.com";
 
 // ✏️  Keep these TRUE on the day: check /admin before the talk. They show on slide 25.
 // Paying customers from outside (not our own test payments).
-export const PAYING_SUBSCRIBERS = 0;
-// Sign-ups from outside. 1 on 10 Dec 2026, from /admin.
-export const SIGNUPS = 1;
+export const PAYING_SUBSCRIBERS = 0; // 15 Dec 2026, /admin: the only paying account is our own test account.
+// Sign-ups from outside (not our own account). 4 on 15 Dec 2026, from /admin: 5 sellers minus our own.
+export const SIGNUPS = 4;
 
 // The goal on slide 25. It is shown as a goal, never as a result.
 export const GOAL = { paying: 8, signups: 20, by: "31 December" };

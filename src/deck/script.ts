@@ -285,7 +285,7 @@ export const SCRIPT: Record<string, SlideScript> = {
     minutes: 1.25,
     say: [
       "So. Two weeks in. Here's the honest number. (pause) Zero paying customers. Yet.",
-      "Payments work. We tested them with our own money. But nobody from outside has paid us yet. We could have put a nicer number on this slide. We didn't want to.",
+      "Payments work. We tested them with our own money. Four sellers have signed up so far. But nobody from outside has paid us yet. We could have put a nicer number on this slide. We didn't want to.",
       "Because this is the real lesson of the whole talk. Building is the easy part now. Two days, with agents. Selling is the real work.",
       "So here's our goal, out loud, and you can hold us to it: eight paying sellers and twenty sign-ups by the thirty-first of December. With free samples made from their own products, partners who already have an audience, and the agent following up every morning.",
     ],

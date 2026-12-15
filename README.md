@@ -30,7 +30,7 @@ All in `src/deck/config.ts`:
 
 - `SPEAKERS`: our three names (Vivan, Vikam, Rahul).
 - `PAYING_SUBSCRIBERS` and `SIGNUPS`: the real numbers on the day, from /admin. Count only people from outside, not your own test payments. They show on slide 25.
-- `GOAL`: the target on slide 25 (8 paying customers and 20 sign-ups by 31 December). It is shown as a goal, never as a result.
+- `GOAL`: the target on slide 25 (20 paying customers by 31 December). It is shown as a goal, never as a result.
 
 ## Where the facts come from
 

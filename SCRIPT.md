@@ -371,7 +371,7 @@ And the agent built this page, the links and the tracking in one evening.
 ### 25. Two weeks in: honest numbers and the goal
 *Rahul, about 1¼ min*
 
-> **If you blank:** Zero, yet. Goal: eight paying, twenty sign-ups by 31 December.
+> **If you blank:** Zero, yet. Goal: twenty paying sellers by 31 December.
 
 So. Two weeks in. Here's the honest number. (pause) Zero paying customers. Yet.
 
@@ -379,7 +379,7 @@ Payments work. We tested them with our own money. Four sellers have signed up so
 
 Because this is the real lesson of the whole talk. Building is the easy part now. Two days, with agents. Selling is the real work.
 
-So here's our goal, out loud, and you can hold us to it: eight paying sellers and twenty sign-ups by the thirty-first of December. With free samples made from their own products, partners who already have an audience, and the agent following up every morning.
+So here's our goal, out loud, and you can hold us to it: twenty paying sellers by the thirty-first of December. With free samples made from their own products, partners who already have an audience, and the agent following up every morning.
 
 **Click:** Let the bars fill to where we really are. Say the goal slowly.
 

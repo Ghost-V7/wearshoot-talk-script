@@ -15,7 +15,7 @@ export const PAYING_SUBSCRIBERS = 0; // 15 Dec 2026, /admin: the only paying acc
 export const SIGNUPS = 4;
 
 // The goal on slide 25. It is shown as a goal, never as a result.
-export const GOAL = { paying: 8, signups: 20, by: "31 December" };
+export const GOAL = { paying: 20, signups: 20, by: "31 December" };
 
 export type PartId = 0 | 1 | 2 | 3;
 
